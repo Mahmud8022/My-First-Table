@@ -1,0 +1,23 @@
+
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+table,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 600px;
+    text-align: center;
+    
+}
+table{
+    margin-left: auto;
+    margin-right: auto;
+ td{
+    height: 60px;
+ }
+ tr{
+    height: 60px;
+ }
